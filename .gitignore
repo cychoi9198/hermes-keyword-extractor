@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Claude / temp scripts
+.claude/
+fix_hermes_skill.py
+install.py
+ssh_kiwipiepy.py
+verify_kiwi.py
+
+# OS
+.DS_Store
+Thumbs.db
